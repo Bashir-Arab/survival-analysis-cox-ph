@@ -7,7 +7,7 @@ This repository contains the presentation slides and accompanying Jupyter notebo
 
 * **Foundations of Survival Analysis:** Right-censoring, survival function $S(t)$, cumulative hazard $H(t)$, and hazard rate $h(t)$.
 * **Core Idea of the Cox PH Model:** Semi-parametric formulation, baseline hazard $h_0(t)$, hazard ratios, and partial likelihood estimation.
-* **Model Evaluation:** Concordance index (C-index), log-rank tests, and testing the proportional hazards assumption.
+* **Model Evaluation:** Testing the proportional hazards assumption, Discrimination & Calibration.
 * **Challenges & Extensions:** Challenges of cox-ph-model, extened and stratified cox.
 * **Python Implementation:** Practical workflows and comparisons using Python survival analysis packages (such as `lifelines`, `pycox`, `DeepSurv` and `DeepHit`).
 
