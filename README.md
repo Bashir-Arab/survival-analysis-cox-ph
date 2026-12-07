@@ -12,6 +12,6 @@ This repository contains the presentation slides and accompanying Jupyter notebo
 * **Python Implementation:** Practical workflows and comparisons using Python survival analysis packages (such as `lifelines`, `pycox`, `DeepSurv` and `DeepHit`).
 
 
-##Jupyter Notebook
+## Jupyter Notebook (cox-model.ipynb)
 The notebook serves as a viaulaizations for the evaluation metrics and a quick implmentation of the Cox PH
 
