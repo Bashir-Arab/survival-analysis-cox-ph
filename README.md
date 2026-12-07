@@ -1,17 +1,55 @@
 
-# Cox Proportional Hazards Model — Survival Analysis Seminar
+# Survival Analysis: The Cox Proportional Hazards Model
 
-This repository contains the presentation slides and accompanying Jupyter notebooks for a seminar on **Survival Analysis**, focusing on the **Cox Proportional Hazards (Cox PH) model**. It serves as a deeper-dive reference for those who want to explore the theoretical intuition and hands-on code after the session.
+Presentation slides and Jupyter notebooks for a seminar on **Survival Analysis**, centered on the **Cox Proportional Hazards (Cox PH) model**. This repository serves as a hands-on reference for seminar attendees who want to explore the theoretical foundations, evaluation metrics, model limitations, and Python implementations in greater depth.
+
+---
 
 ## Topics Covered
 
 * **Foundations of Survival Analysis:** Right-censoring, survival function $S(t)$, cumulative hazard $H(t)$, and hazard rate $h(t)$.
 * **Core Idea of the Cox PH Model:** Semi-parametric formulation, baseline hazard $h_0(t)$, hazard ratios, and partial likelihood estimation.
-* **Model Evaluation:** Testing the proportional hazards assumption, Discrimination & Calibration.
-* **Challenges & Extensions:** Challenges of cox-ph-model, extened and stratified cox.
-* **Python Implementation:** Practical workflows and comparisons using Python survival analysis packages (such as `lifelines`, `pycox`, `DeepSurv` and `DeepHit`).
+* **Model Evaluation:** Concordance index (C-index), time-dependent concordance ($C^{\text{td}}$), Integrated Brier Score (IBS), and testing the proportional hazards assumption via Schoenfeld residuals.
+* **Limitations & Modern Extensions:** Relaxing the proportional hazards assumption using stratification, time-varying covariates, and neural survival models (**Cox-Time**).
+* **Python Implementation:** Practical workflows and comparisons using Python survival analysis packages such as `lifelines`, `scikit-survival`, and `pycox`.
 
+---
 
-## Jupyter Notebook (cox-model.ipynb)
-The notebook serves as a viaulaizations for the evaluation metrics and a quick implmentation of the Cox PH
+## Repository Contents
 
+* `slides/` — Seminar presentation slides covering theory, equations, and visual intuition.
+* `cox_model.ipynb` — Core implementation of the classical Cox Proportional Hazards model, hazard ratio interpretation, and proportional hazards diagnostics.
+* `S3.4_Cox-Time.ipynb` — Adapted tutorial notebook demonstrating **Cox-Time**, a continuous-time neural network extension of the Cox PH model that relaxes the proportional hazards assumption.
+
+---
+
+## About `S3.4_Cox-Time.ipynb` (Adapted Notebook)
+
+### Why It Is Included
+A core limitation of the standard Cox Proportional Hazards model is the **proportional hazards assumption**: the relative risk between two individuals is assumed to remain constant over time. When covariate effects vary over time, standard Cox PH can become misspecified.
+
+`S3.4_Cox-Time.ipynb` bridges the classical Cox PH model presented in the seminar to modern deep survival analysis. Proposed by Kvamme et al. (2019), **Cox-Time** parameterizes the log-risk function as a neural network $g(\mathbf{x}, t)$ that takes both covariates $\mathbf{x}$ and time $t$ as inputs—preserving Cox's continuous-time partial-likelihood framework while removing the proportional hazards constraint.
+
+### Minor Adjustments Made to the Original Notebook
+This notebook is reused and lightly adapted from George H. Chen's [`survival-intro`](https://github.com/georgehc/survival-intro) repository with the following modifications:
+1. **Seminar Framing & Attribution Header:** Added an opening Markdown overview connecting Cox-Time to the proportional hazards limitation discussed in the seminar slides, along with full source attribution.
+2. **Environment & Reproducibility Setup:** Added inline package installation instructions (`pycox`, `torchtuples`) and fixed random seeds (`numpy` and `torch`) for consistent results across runs.
+3. **Expanded Annotations:** Added clarifying comments around data preprocessing, training loss, and time-dependent evaluation metrics ($C^{\text{td}}$ and Integrated Brier Score) for attendees new to `pycox`.
+
+---
+
+## References & Attribution
+
+### Adapted Notebook & Source Repository
+* **Specific Notebook:** Chen, G. H. *S3.4_Cox-Time.ipynb* [Jupyter Notebook]. GitHub. https://github.com/georgehc/survival-intro/blob/main/S3.4_Cox-Time.ipynb
+* **Full Repository:** Chen, G. H. *survival-intro: Introduction to Survival Analysis* [Computer software]. GitHub. https://github.com/georgehc/survival-intro
+
+```bibtex
+@misc{chen_survival_intro,
+  author       = {Chen, George H.},
+  title        = {survival-intro: Introduction to Survival Analysis},
+  year         = {2024},
+  publisher    = {GitHub},
+  journal      = {GitHub repository},
+  howpublished = {\url{[https://github.com/georgehc/survival-intro](https://github.com/georgehc/survival-intro)}}
+}
