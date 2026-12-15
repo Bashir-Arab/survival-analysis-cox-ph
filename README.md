@@ -39,26 +39,17 @@ This notebook is reused and lightly adapted from George H. Chen's [`survival-int
 ---
 
 ## References & Attribution
-
-### Adapted Notebook & Source Repository
-* **Talk and Presentation:**
-** Kleinbaum, D. G., & Klein, M. (2012). Survival Analysis: A Self-Learning Text (3rd ed.). 
-Springer.(Chapters 1 & 3, pp. 1–53, 97–159).
-https://doi.org/
-10.1007/978-1-4419-6646-9
-** Royston, P., & Altman, D. G. (2013). External validation of a Cox prognostic model: principles and 
-methods. BMC Medical Research Methodology, 13(1), 33
-** Chen, G. H. (2021). A Tour of Survival Analysis, from Classical to Modern [Tutorial slides]. 
-Carnegie Mellon University.
-https
-://sites.google.com/view/survival-analysis-tutorial
-** Sontag, D., & Szolovits, P. (2019). 6.S897 / HST.956: Machine Learning for Healthcare (Lectures 4 
-& 5: Risk Stratification and Survival Modeling) [Lecture Notes]. MIT OpenCourseWare.
-https
-://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/
-** Chen, G. H. (2024). An Introduction to Deep Survival Analysis Models for Predicting Time-to
-Event Outcomes. Foundations and Trends® in Machine Learning, 17(6), 921–1100. 
+### Talk and Presentation:
+* Kleinbaum, D. G., & Klein, M. (2012). Survival Analysis: A Self-Learning Text (3rd ed.). Springer.(Chapters 1 & 3, pp. 1–53, 97–159).
+https://doi.org/10.1007/978-1-4419-6646-9
+* Royston, P., & Altman, D. G. (2013). External validation of a Cox prognostic model: principles and methods. BMC Medical Research Methodology, 13(1), 33
+* Chen, G. H. (2021). A Tour of Survival Analysis, from Classical to Modern [Tutorial slides]. Carnegie Mellon University.
+https://sites.google.com/view/survival-analysis-tutorial
+*  Sontag, D., & Szolovits, P. (2019). 6.S897 / HST.956: Machine Learning for Healthcare (Lectures 4 & 5: Risk Stratification and Survival Modeling) [Lecture Notes]. MIT OpenCourseWare.
+https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/
+* Chen, G. H. (2024). An Introduction to Deep Survival Analysis Models for Predicting Time-to Event Outcomes. Foundations and Trends® in Machine Learning, 17(6), 921–1100. 
 https://doi.org/10.1561/2200000114
+### Adapted Notebook & Source Repository
 * **Specific Notebook:** Chen, G. H. *S3.4_Cox-Time.ipynb* [Jupyter Notebook]. GitHub. https://github.com/georgehc/survival-intro/blob/main/S3.4_Cox-Time.ipynb
 * **Full Repository:** Chen, G. H. *survival-intro: Introduction to Survival Analysis* [Computer software]. GitHub. https://github.com/georgehc/survival-intro
 
