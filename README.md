@@ -52,13 +52,3 @@ https://doi.org/10.1561/2200000114
 ### Adapted Notebook & Source Repository
 * **Specific Notebook:** Chen, G. H. *S3.4_Cox-Time.ipynb* [Jupyter Notebook]. GitHub. https://github.com/georgehc/survival-intro/blob/main/S3.4_Cox-Time.ipynb
 * **Full Repository:** Chen, G. H. *survival-intro: Introduction to Survival Analysis* [Computer software]. GitHub. https://github.com/georgehc/survival-intro
-
-```bibtex
-@misc{chen_survival_intro,
-  author       = {Chen, George H.},
-  title        = {survival-intro: Introduction to Survival Analysis},
-  year         = {2024},
-  publisher    = {GitHub},
-  journal      = {GitHub repository},
-  howpublished = {\url{[https://github.com/georgehc/survival-intro](https://github.com/georgehc/survival-intro)}}
-}
