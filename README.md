@@ -19,16 +19,16 @@ Presentation slides and Jupyter notebooks for a seminar on **Survival Analysis**
 
 * `slides/` — Seminar presentation slides covering theory, equations, and visual intuition.
 * `cox_model.ipynb` — Core implementation of the classical Cox Proportional Hazards model, hazard ratio interpretation, and proportional hazards diagnostics.
-* `S3.4_Cox-Time.ipynb` — Adapted tutorial notebook demonstrating **Cox-Time**, a continuous-time neural network extension of the Cox PH model that relaxes the proportional hazards assumption.
+* `cox_model_fitting_evaluation.ipynb` — Adapted tutorial notebook demonstrating **Cox-Time**, a continuous-time neural network extension of the Cox PH model that relaxes the proportional hazards assumption.
 
 ---
 
-## About `S3.4_Cox-Time.ipynb` (Adapted Notebook)
+## About `cox_model_fitting_evaluation.ipynb` (Adapted Notebook) "Not Completed Yet"
 
 ### Why It Is Included
 A core limitation of the standard Cox Proportional Hazards model is the **proportional hazards assumption**: the relative risk between two individuals is assumed to remain constant over time. When covariate effects vary over time, standard Cox PH can become misspecified.
 
-`S3.4_Cox-Time.ipynb` bridges the classical Cox PH model presented in the seminar to modern deep survival analysis. Proposed by Kvamme et al. (2019), **Cox-Time** parameterizes the log-risk function as a neural network $g(\mathbf{x}, t)$ that takes both covariates $\mathbf{x}$ and time $t$ as inputs—preserving Cox's continuous-time partial-likelihood framework while removing the proportional hazards constraint.
+`cox_model_fitting_evaluation.ipynb` bridges the classical Cox PH model presented in the seminar to modern deep survival analysis. Proposed by Kvamme et al. (2019), **Cox-Time** parameterizes the log-risk function as a neural network $g(\mathbf{x}, t)$ that takes both covariates $\mathbf{x}$ and time $t$ as inputs—preserving Cox's continuous-time partial-likelihood framework while removing the proportional hazards constraint.
 
 ### Minor Adjustments Made to the Original Notebook
 This notebook is reused and lightly adapted from George H. Chen's [`survival-intro`](https://github.com/georgehc/survival-intro) repository with the following modifications:
@@ -41,6 +41,24 @@ This notebook is reused and lightly adapted from George H. Chen's [`survival-int
 ## References & Attribution
 
 ### Adapted Notebook & Source Repository
+* **Talk and Presentation:**
+** Kleinbaum, D. G., & Klein, M. (2012). Survival Analysis: A Self-Learning Text (3rd ed.). 
+Springer.(Chapters 1 & 3, pp. 1–53, 97–159).
+https://doi.org/
+10.1007/978-1-4419-6646-9
+** Royston, P., & Altman, D. G. (2013). External validation of a Cox prognostic model: principles and 
+methods. BMC Medical Research Methodology, 13(1), 33
+** Chen, G. H. (2021). A Tour of Survival Analysis, from Classical to Modern [Tutorial slides]. 
+Carnegie Mellon University.
+https
+://sites.google.com/view/survival-analysis-tutorial
+** Sontag, D., & Szolovits, P. (2019). 6.S897 / HST.956: Machine Learning for Healthcare (Lectures 4 
+& 5: Risk Stratification and Survival Modeling) [Lecture Notes]. MIT OpenCourseWare.
+https
+://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/
+** Chen, G. H. (2024). An Introduction to Deep Survival Analysis Models for Predicting Time-to
+Event Outcomes. Foundations and Trends® in Machine Learning, 17(6), 921–1100. 
+https://doi.org/10.1561/2200000114
 * **Specific Notebook:** Chen, G. H. *S3.4_Cox-Time.ipynb* [Jupyter Notebook]. GitHub. https://github.com/georgehc/survival-intro/blob/main/S3.4_Cox-Time.ipynb
 * **Full Repository:** Chen, G. H. *survival-intro: Introduction to Survival Analysis* [Computer software]. GitHub. https://github.com/georgehc/survival-intro
 
