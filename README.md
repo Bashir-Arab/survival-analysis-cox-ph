@@ -18,7 +18,7 @@ Presentation slides and Jupyter notebooks for a seminar on **Survival Analysis**
 ## Repository Contents
 
 * `slides/` — Seminar presentation slides covering theory, equations, and visual intuition.
-* `cox_model.ipynb` — Core implementation of the classical Cox Proportional Hazards model, hazard ratio interpretation, and proportional hazards diagnostics.
+* `survival_analysis_visualizations.ipynb` — Visualizations/Figure that demonstrate the core concepts of survival function, hazard ratio interpretation, and proportional hazards diagnostics.
 * `cox_model_fitting_evaluation.ipynb` — Adapted tutorial notebook demonstrating **Cox-Time**, a continuous-time neural network extension of the Cox PH model that relaxes the proportional hazards assumption.
 
 ---
