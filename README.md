@@ -31,7 +31,7 @@ A core limitation of the standard Cox Proportional Hazards model is the **propor
 `cox_model_fitting_evaluation.ipynb` bridges the classical Cox PH model presented in the seminar to modern deep survival analysis. Proposed by Kvamme et al. (2019), **Cox-Time** parameterizes the log-risk function as a neural network $g(\mathbf{x}, t)$ that takes both covariates $\mathbf{x}$ and time $t$ as inputs—preserving Cox's continuous-time partial-likelihood framework while removing the proportional hazards constraint.
 
 ### Minor Adjustments Made to the Original Notebook
-This notebook is reused and lightly adapted from George H. Chen's [`survival-intro`](https://github.com/georgehc/survival-intro) repository with the following modifications:
+This notebook is reused and lightly adapted from George H. Chen's [`survival-intro/S3.4_Cox-Time`](https://github.com/georgehc/survival-intro/blob/main/S3.4_Cox-Time.ipynb) repository with the following modifications:
 1. **Seminar Framing & Attribution Header:** Added an opening Markdown overview connecting Cox-Time to the proportional hazards limitation discussed in the seminar slides, along with full source attribution.
 2. **Environment & Reproducibility Setup:** Added inline package installation instructions (`pycox`, `torchtuples`) and fixed random seeds (`numpy` and `torch`) for consistent results across runs.
 3. **Expanded Annotations:** Added clarifying comments around data preprocessing, training loss, and time-dependent evaluation metrics ($C^{\text{td}}$ and Integrated Brier Score) for attendees new to `pycox`.
